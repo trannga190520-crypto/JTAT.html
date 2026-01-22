@@ -19,10 +19,7 @@ export const Navbar: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center">
           <div className="flex items-center">
-            <a href="#" className={`text-2xl font-bold tracking-tighter ${scrolled ? 'text-slate-900' : 'text-slate-900'} flex items-center gap-2`}>
-              <span className="bg-teal-600 text-white px-2 py-1 rounded md:bg-opacity-100">{COMPANY_INFO.abbr}</span>
-              <span className="hidden md:block text-lg font-medium text-slate-700">{COMPANY_INFO.name}</span>
-            </a>
+            {/* Logo removed as requested */}
           </div>
           
           {/* Desktop Menu */}
@@ -31,7 +28,11 @@ export const Navbar: React.FC = () => {
               <a
                 key={item.label}
                 href={item.href}
-                className="text-slate-600 hover:text-teal-600 font-medium transition-colors text-sm uppercase tracking-wide"
+                className={`font-medium transition-colors text-sm uppercase tracking-wide ${
+                  scrolled 
+                    ? 'text-slate-600 hover:text-blue-600' 
+                    : 'text-white/90 hover:text-white'
+                }`}
               >
                 {item.label}
               </a>
@@ -42,7 +43,11 @@ export const Navbar: React.FC = () => {
           <div className="md:hidden flex items-center">
             <button
               onClick={() => setIsOpen(!isOpen)}
-              className="text-slate-700 hover:text-teal-600 focus:outline-none"
+              className={`focus:outline-none ${
+                scrolled 
+                  ? 'text-slate-700 hover:text-blue-600' 
+                  : 'text-white hover:text-blue-200'
+              }`}
             >
               {isOpen ? <X size={24} /> : <Menu size={24} />}
             </button>
@@ -59,7 +64,7 @@ export const Navbar: React.FC = () => {
                 key={item.label}
                 href={item.href}
                 onClick={() => setIsOpen(false)}
-                className="block px-3 py-3 text-base font-medium text-slate-600 hover:text-teal-600 hover:bg-slate-50 rounded-md"
+                className="block px-3 py-3 text-base font-medium text-slate-600 hover:text-blue-600 hover:bg-slate-50 rounded-md"
               >
                 {item.label}
               </a>

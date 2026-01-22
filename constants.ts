@@ -8,7 +8,8 @@ export const COMPANY_INFO = {
   name: "捷途安特",
   abbr: "JTAT",
   full_name: "Jietu Ante Technology",
-  slogan: "优化和赋能用户全生命周期旅程的SAAS平台",
+  slogan: "杭州捷途安特科技有限公司",
+  hero_subtitle: "数字化解决方案服务商 · 智能系统建设专家 · 全链路运营赋能平台",
   description: "我们是一家以科技驱动，为客户提供用户管理、智能运营、支付结算AI数字化服务等可信赖的敏捷方案，致力于成为您最可靠的数字化合作伙伴。",
   values: [
     { letter: "J", word: "Journey", meaning: "旅程 - 陪伴用户全生命周期" },
@@ -19,7 +20,7 @@ export const COMPANY_INFO = {
 };
 
 export const NAV_ITEMS = [
-  { label: "首页", href: "#hero" },
+  { label: "公司简介", href: "#intro" },
   { label: "核心业务", href: "#core-business" },
   { label: "用户管理", href: "#service-user" },
   { label: "智能运营", href: "#service-ops" },
@@ -33,16 +34,19 @@ export const CORE_BUSINESS_OVERVIEW = [
     title: "用户管理服务",
     description: "构建全方位的用户身份体系，实现从注册到留存的精细化管理。",
     icon: Users,
+    link: "#service-user"
   },
   {
     title: "智能运营方案",
     description: "利用大数据与AI算法，自动化营销流程，提升用户活跃度与转化率。",
     icon: BrainCircuit,
+    link: "#service-ops"
   },
   {
     title: "支付结算AI数字化",
     description: "安全高效的资金处理系统，融合AI风控，保障每一笔交易的安全。",
     icon: CreditCard,
+    link: "#service-pay"
   }
 ];
 
@@ -92,7 +96,7 @@ export const SERVICE_PAY = {
 };
 
 export const CONTACT_INFO = {
-  address: "中国·上海市浦东新区张江高科技园区",
+  address: "杭州市上城区彭埠街道建福街51号德汀大厦写字楼508室",
   email: "contact@jtat-tech.com",
   phone: "400-123-4567"
 };
